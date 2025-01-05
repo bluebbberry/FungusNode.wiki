@@ -1,6 +1,8 @@
 Social Web:
 - Interface to AI models for users
 - Sharing of basic information for fungi to join the mycelium web
+- Receive commands and feedback from users
+- Maybe also scrape data? (consensus-oriented)
 
 Semantic Web:
 - Storing of calculation results
