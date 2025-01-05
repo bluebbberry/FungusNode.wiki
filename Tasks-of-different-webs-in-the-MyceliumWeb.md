@@ -13,3 +13,5 @@ Peer-To-Peer/Knowledge "Web" for decentralized federated learning:
 - Computation
 - Aggregation
 - Evolution
+
+--> Will be coordinated by a protocol that builds on the protocols/technologies of the other webs (mainly ActivityPub, RDF, decentralized, federated learning algorithms)
