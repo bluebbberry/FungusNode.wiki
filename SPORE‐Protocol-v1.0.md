@@ -13,17 +13,17 @@ Every participating node runs the following protocol, which consists of two main
 - Semantic web: web resources with linked data (usually based on RDF)
 - Decentralized federated learning: method that doesn't need a central data centre. Computations are distributed.
 
-# Protocol
+## Protocol
 
 Now the different stages in detail:
 
-## 1. LOOK FOR NEW FUNGUS-GROUP TO JOIN
+### 1. LOOK FOR NEW FUNGUS-GROUP TO JOIN
 
 - 1.1 **INITIALISATION:** read config and information of running calculation from nutrial hashtag
 - 1.2 **REQUEST-TO-JOIN:** anounce request for joining the next training epoche to nutrial hashtag
 - 1.3 **ACCEPT-JOIN (Fallback: TRY NEW HASHTAG, then 1):** if received join-request, it also contains necessary information to join the calculation
 
-## 2. TRAIN UNTIL CHANGE OF FUNGUS-GROUP
+### 2. TRAIN UNTIL CHANGE OF FUNGUS-GROUP
 
 - 2.1 **RUN CURRENT LEARNING PROTOCOL:** based on the learning protocol that was agreed on, do training, which results in a new model (either by directly sharing models or by sharing updates between nodes)
 - 2.2 **DEPLOY MODEL AND WAIT TO AGGREGATE USER FEEDBACK:** deploy model ("fungus-fruit") and wait for user feedback (which is generated through user-interaction)
