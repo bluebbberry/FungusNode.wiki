@@ -4,6 +4,6 @@ Welcome to the FungusNode wiki!
 - [Tasks of different webs in the MyceliumWeb](https://github.com/bluebbberry/FungusNode/wiki/Tasks-of-different-webs-in-the-MyceliumWeb)
 - [Protocol that enables the MyceliumWeb](https://github.com/bluebbberry/FungusNode/wiki/Decentralized-federated-AI-protocol-that-lives-on-intersection-between-the-%22semantic%22-and-%22social%22-web)
 
-### SAC-Protocol definitions
+### SPORE-Protocol definitions
 
-- [SAC-Protocol v1.0](https://github.com/bluebbberry/FungusNode/wiki/SAC%E2%80%90Protocol-v1.0)
+- [SPORE-Protocol v1.0](https://github.com/bluebbberry/FungusNode/wiki/SPORE%E2%80%90Protocol-v1.0)
