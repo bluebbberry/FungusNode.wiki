@@ -6,7 +6,7 @@ Every participating node runs the following protocol, which consists of twelve m
 2. **REQUEST-TO-JOIN:** anounce request for joining the next training epoche to nutrial hashtag
 3. **ACCEPT-JOIN (Fallback: TRY NEW HASHTAG, then 1):** if received join-request, it also contains necessary information to join the calculation
 4. **RUN CURRENT LEARNING PROTOCOL:** based on the learning protocol that was agreed on, do training, which results in a new model (either by directly sharing models or by sharing updates between nodes)
-5. **DEPLOY MODEL AND WAIT TO AGGREGATE USER FEEDBACK:** deploy model and wait for user feedback (which is generated through user-interaction)
+5. **DEPLOY MODEL AND WAIT TO AGGREGATE USER FEEDBACK:** deploy model ("fungus-fruit") and wait for user feedback (which is generated through user-interaction)
 6. **END OF LEARNING:** calculate performance/fitness based on user feedback and other agreed on criteria (maybe also sources from semantic web or shared data from users e.g. through SOLID pods)
 7. **AGGREGATE RESULT FROM OTHER NODES:** aggregate result and adapt own behaviour based on that
 8. **WRITE RESULT TO SEMANTIC WEB:** result is written to semantic web
