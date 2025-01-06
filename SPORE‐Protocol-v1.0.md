@@ -1,6 +1,6 @@
 SPORE – Self-Propagating Ontological Resource Exchange Protocol
 
-Every participating node runs the following protocol, which consists of four stages:
+Every participating node runs the following protocol, which consists of twelve main stages:
 
 1. **INITIALISATION:** read config and information of running calculation from nutrial hashtag
 2. **REQUEST-TO-JOIN:** anounce request for joining the next training epoche to nutrial hashtag
