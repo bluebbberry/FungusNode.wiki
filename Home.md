@@ -6,4 +6,4 @@ Welcome to the FungusNode wiki!
 
 ### SAC-Protocol definitions
 
-- [SAC-Protocol v1.0](https://github.com/bluebbberry/FungusNode/wiki/SAC%E2%80%90Protocol-Defintion)
+- [SAC-Protocol v1.0](https://github.com/bluebbberry/FungusNode/wiki/SAC%E2%80%90Protocol-v1.0)
