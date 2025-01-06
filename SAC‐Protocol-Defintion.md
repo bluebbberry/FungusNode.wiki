@@ -3,7 +3,7 @@ Every participating node runs the following protocol, which consists of four sta
 1. **INITIALISATION:** read config and information of running calculation from nutrial hashtag
 2. **REQUEST-TO-JOIN:** anounce request for joining the next training epoche to nutrial hashtag
 3. **ACCEPT-JOIN (Fallback: TRY NEW HASHTAG, then 1):** if received join-request, it also contains necessary information to join the calculation
-4. **RUN CURRENT LEARNING PROTOCOL:** based on the learning protocol that was agreed on, do training
+4. **RUN CURRENT LEARNING PROTOCOL:** based on the learning protocol that was agreed on, do training, which results in a new model
 5. **DEPLOY MODEL AND WAIT TO AGGREGATE USER FEEDBACK:** deploy model and wait for user feedback (which is generated through user-interaction)
 6. **END OF LEARNING:** calculate performance and share result with other nodes
 7. **AGGREGATE RESULT FROM OTHER NODES:** aggregate result and adapt own behaviour based on that
