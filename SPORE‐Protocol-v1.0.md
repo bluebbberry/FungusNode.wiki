@@ -34,7 +34,3 @@ Now the different stages in detail:
 - 2.7 **DECIDE WHETHER TO SCRAPE FOR MYCELIAL HASHTAGS**: decide based on performance whether to scrape the Fediverse for new mycelial hashtags
 - 2.8 **PREPARE NEW ROUND**: see through incoming join-requests and decide which should join
 - 2.9 **READ RESULT FROM MYCELIAL HASHTAGS AND DECIDE TO SWITCH LEARNING-GROUP/MODEL:** Based on user feedback and overall performance, decide whether to switch or to stay (stay: back to 4., switch: change nutrial hashtag and go back to 1.)
-
-## 1. 
-
-TODO
