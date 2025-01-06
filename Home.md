@@ -6,4 +6,4 @@ Welcome to the FungusNode wiki!
 
 ### SPORE-Protocol definitions
 
-- [SPORE-Protocol v1.0](https://github.com/bluebbberry/FungusNode/wiki/SPORE%E2%80%90Protocol-v1.0)
+- [SPORE-Protocol v0.1](https://github.com/bluebbberry/FungusNode/wiki/SPORE%E2%80%90Protocol-v0.1)
