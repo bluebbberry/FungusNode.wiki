@@ -12,8 +12,8 @@ Every participating node runs the following protocol, which consists of twelve m
 8. **WRITE RESULT TO SEMANTIC WEB:** result is written to semantic web
 9. **SHARE LINK TO RESULT ON SOCIAL WEB:** result in semantic web is linked and shared on social web to mycelial hashtags (with link to current nutrial hashtag)
 10. **DECIDE WHETHER TO SCRAPE FOR MYCELIAL HASHTAGS**: decide based on performance whether to scrape the Fediverse for new mycelial hashtags
-11. **READ RESULT FROM OTHER HASHTAGS AND DECIDE TO SWITCH LEARNING-GROUP/MODEL:** Based on user feedback and overall performance, decide whether to switch or to stay (stay: continue, switch: change nutrial hashtag and go back to 1.)
-12. **PREPARE NEW ROUND**: see through incoming join-requests and decide which should join
+11. **PREPARE NEW ROUND**: see through incoming join-requests and decide which should join
+12. **READ RESULT FROM OTHER HASHTAGS AND DECIDE TO SWITCH LEARNING-GROUP/MODEL:** Based on user feedback and overall performance, decide whether to switch or to stay (stay: back to 4., switch: change nutrial hashtag and go back to 1.)
 
 ## 1. 
 
