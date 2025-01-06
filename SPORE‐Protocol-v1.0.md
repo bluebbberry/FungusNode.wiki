@@ -1,5 +1,7 @@
 SPORE – Self-Propagating Ontological Resource Exchange Protocol
 
+![https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938](https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938)
+
 ## Terms and Definitions
 
 - Mycelial hashtags: hashtags over which the fungus compares different fungus groups against one another. The fungus compares at the end of an epoche if the other fungus group with the other hashtag is doing better and whether to switch makes sense.
@@ -34,5 +36,3 @@ Now the different stages in detail:
 - 2.7 **DECIDE WHETHER TO SCRAPE FOR MYCELIAL HASHTAGS**: decide based on performance whether to scrape the Fediverse for new mycelial hashtags
 - 2.8 **PREPARE NEW ROUND**: see through incoming join-requests and decide which should join
 - 2.9 **READ RESULT FROM MYCELIAL HASHTAGS AND DECIDE TO SWITCH LEARNING-GROUP/MODEL:** Based on user feedback and overall performance, decide whether to switch or to stay (stay: back to 4., switch: change nutrial hashtag and go back to 1.)
-
-![https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938](https://camo.githubusercontent.com/1c216bcc1276822f700018a4cf5e44cdbd5ece622e7d719352127d65e6adef34/68747470733a2f2f63646e2e73686f706966792e636f6d2f732f66696c65732f312f303030332f303034312f373033382f66696c65732f4c6966656379636c655f477265656e5f56332e706e673f763d31363136313836313938)
