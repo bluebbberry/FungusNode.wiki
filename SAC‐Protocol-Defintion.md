@@ -1,0 +1,6 @@
+Every participating node runs the following protocol, which consists of four stages:
+
+1. ...
+
+
+## 1. ...
