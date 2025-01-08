@@ -15,3 +15,5 @@ Peer-To-Peer/Knowledge "Web" for decentralized federated learning:
 - Evolution
 
 --> Will be coordinated by a protocol that builds on the protocols/technologies of the other webs (mainly ActivityPub, RDF, decentralized and federated learning algorithms)
+
+The fungi theoretically can live only on the semantic web, but it needs user feedback to improve its models. There need to be incentives put in place for users to give the fungi feedback and for the fungi to share useful knowledge with the users through its fruits on the social web.
